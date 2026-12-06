@@ -3,7 +3,7 @@ import json, os, re, urllib.request
 from datetime import datetime
 
 USUARIO = "GERARDOBR01"
-NOMBRES = {"CAJITAS-": "Guardadito", "Grind001": "Serie", "Asistente-de-piso": "Asistente de Piso", "CRM-CLIENTES-": "CRM Certeza"}
+NOMBRES = {"CAJITAS-": "Guardadito", "Grind001": "Serie", "Asistente-de-piso": "Asistente de Piso", "CRM-CLIENTES-": "CRM Certeza", "rolar-app": "Rolar"}
 MOSTRAR = set(NOMBRES)  | {"veristack", "Grip"}  # solo los proyectos que presento en el perfil
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
@@ -38,7 +38,7 @@ for fecha, repo, titulo, url in novedades:
     d = datetime.fromisoformat(fecha.replace("Z", "+00:00"))
     titulo = titulo.replace("|", "/")
     lineas.append(f"- **{NOMBRES.get(repo, repo)}** · [{titulo}]({url}) <sub>{d.day} {MESES[d.month - 1]}</sub>")
-    if len(lineas) == 5:
+    if len(lineas) == 3:
         break
 
 bloque = "<!--NOVEDADES:INICIO-->\n" + "\n".join(lineas) + "\n<!--NOVEDADES:FIN-->"
