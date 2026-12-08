@@ -30,8 +30,8 @@ El gym de quien pelea: tu rutina se acomoda a tus días de jiu jitsu, a cómo ll
 #### Últimos cambios
 
 <!--NOVEDADES:INICIO-->
-- **Rolar** · [Pulido: jiu jitsu del día, dolores que no inventan días y rutinas que no fallan (#8)](https://github.com/GERARDOBR01/rolar-app/commit/e65cc946ad711584be0a910bb026dfdb8661beff) <sub>6 dic</sub>
-- **Rolar** · [La versión de verdad, probada: contrato con la nube, humo real y candado del APK (#7)](https://github.com/GERARDOBR01/rolar-app/commit/a0bedc85eeb70264d48b6c626b751e97cfefe173) <sub>1 dic</sub>
+- **Rolar** · [Actualizaciones sin APK con EAS Update (decisión 0032) (#13)](https://github.com/GERARDOBR01/rolar-app/commit/8c06c908132094a7d88129b4ccda2e9b25d85000) <sub>7 dic</sub>
+- **Rolar** · [app_admins sin sesión: cero renglones en vez de error (#14)](https://github.com/GERARDOBR01/rolar-app/commit/00b45abaaa0d263600e47cfdef0294c6ebaf7645) <sub>6 dic</sub>
 - **Guardadito** · [Lista para publicar: capturas y ficha de Play con la app nueva (v0.23)](https://github.com/GERARDOBR01/CAJITAS-/commit/3a2ee3ba60cbe24ffe565d50bfa054d964b69fab) <sub>26 oct</sub>
 <!--NOVEDADES:FIN-->
 
