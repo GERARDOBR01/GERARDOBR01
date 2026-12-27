@@ -30,9 +30,9 @@ El gym de quien pelea: tu rutina se acomoda a tus días de jiu jitsu, a cómo ll
 #### Últimos cambios
 
 <!--NOVEDADES:INICIO-->
-- **Rolar** · [Agrega el estándar para dibujar los monitos (docs/MONITOS.md)](https://github.com/GERARDOBR01/rolar-app/commit/09a00e0719d0faf356912f782813741d7852ec35) <sub>24 dic</sub>
+- **Rolar** · [Robot: las pruebas hacen fila, una por procesador](https://github.com/GERARDOBR01/rolar-app/commit/541b5de95fd6de656709c5498658f990b701c135) <sub>27 dic</sub>
+- **Rolar** · [Robot: si tu peso no aparece, dice qué se veía y qué tronó](https://github.com/GERARDOBR01/rolar-app/commit/7be46cf59e5fa3df8fbcba41630fb50b02dee0a5) <sub>27 dic</sub>
 - **Guardadito** · [Lista para publicar: capturas y ficha de Play con la app nueva (v0.23)](https://github.com/GERARDOBR01/CAJITAS-/commit/3a2ee3ba60cbe24ffe565d50bfa054d964b69fab) <sub>26 oct</sub>
-- **Guardadito** · [Te entiende: el primer pasito, los montos chicos y un recordatorio amable (v0.22)](https://github.com/GERARDOBR01/CAJITAS-/commit/e53c89d52d1b2efa6808e0c6a898ef4e72503789) <sub>26 oct</sub>
 <!--NOVEDADES:FIN-->
 
 <sub>[LinkedIn](https://www.linkedin.com/in/gerardo-barrera-dev/) · Software & Networks Engineering student in Guadalajara, building apps and tools with AI.</sub>
